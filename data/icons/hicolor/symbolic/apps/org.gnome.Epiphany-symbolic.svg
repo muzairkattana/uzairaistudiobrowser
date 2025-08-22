@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+    <title>Uzair AI Studio - Symbolic</title>
+    
+    <!-- AI Brain Head Outline - Simple and clean -->
+    <path d="M 8 2 
+             C 6 2, 4.5 2.8, 4.5 4
+             C 4.2 4.2, 4.2 4.5, 4.5 4.7
+             C 4.5 5.2, 4.8 5.6, 5.2 5.8
+             C 5.2 6.3, 5.5 6.5, 5.9 6.5
+             C 6.1 6.9, 6.5 7.1, 6.9 7.1
+             C 7.2 7.4, 7.6 7.5, 8 7.5
+             C 8.4 7.5, 8.8 7.4, 9.1 7.1
+             C 9.5 7.1, 9.9 6.9, 10.1 6.5
+             C 10.5 6.5, 10.8 6.3, 10.8 5.8
+             C 11.2 5.6, 11.5 5.2, 11.5 4.7
+             C 11.8 4.5, 11.8 4.2, 11.5 4
+             C 11.5 2.8, 10 2, 8 2 Z" 
+          fill="none" 
+          stroke="#2e3436" 
+          stroke-width="0.8" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Simple Circuit Pattern -->
+    <g fill="#2e3436" stroke="#2e3436" stroke-width="0.5">
+        <!-- Top circuit line -->
+        <line x1="5.5" y1="3.5" x2="9.5" y2="3.5" stroke-linecap="round"/>
+        <circle cx="6" cy="3.5" r="0.4"/>
+        <circle cx="9" cy="3.5" r="0.4"/>
+        
+        <!-- Middle circuit with branch -->
+        <line x1="5" y1="5" x2="9" y2="5" stroke-linecap="round"/>
+        <line x1="7" y1="4" x2="7" y2="6" stroke-linecap="round"/>
+        <circle cx="5.5" cy="5" r="0.3"/>
+        <circle cx="7" cy="5" r="0.4" fill="none" stroke-width="0.4"/>
+        <circle cx="8.5" cy="5" r="0.3"/>
+        
+        <!-- Bottom circuit -->
+        <line x1="6" y1="6.2" x2="9.5" y2="6.2" stroke-linecap="round"/>
+        <circle cx="6.5" cy="6.2" r="0.3"/>
+        <circle cx="9" cy="6.2" r="0.4"/>
+    </g>
+    
+    <!-- Minimalist text representation with dots -->
+    <g fill="#2e3436" opacity="0.7">
+        <!-- "AI" representation as small dots -->
+        <circle cx="7" cy="10" r="0.4"/>
+        <circle cx="9" cy="10" r="0.4"/>
+        <!-- Studio dot -->
+        <circle cx="8" cy="12" r="0.3"/>
+    </g>
+    
+</svg>
